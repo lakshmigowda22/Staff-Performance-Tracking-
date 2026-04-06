@@ -1,0 +1,45 @@
+# ─── Environment Variables (NEVER push these) ───
+.env
+backend/.env
+frontend/.env
+
+# ─── Python ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.Python
+
+# ─── Virtual Environment ─────────────────────────
+venv/
+env/
+.venv/
+backend/venv/
+
+# ─── Node / React / Vite ─────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.next/
+*.local
+
+# ─── Django / FastAPI ────────────────────────────
+db.sqlite3
+media/
+staticfiles/
+*.log
+
+# ─── IDE ─────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ─── OS ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
